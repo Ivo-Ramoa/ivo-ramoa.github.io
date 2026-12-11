@@ -1061,7 +1061,7 @@ let NP=16;
 function buildPath(){
   const portrait=innerWidth/innerHeight<1,phoneL=innerHeight<500&&!portrait;
   camera.fov=portrait?64:phoneL?52:45;camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
-  const dist=portrait?9.4:phoneL?7.6:8.7,ty=portrait?.8:2.75,cy=portrait?2.2:1.8,off=portrait?0:phoneL?2.1:1.0;
+  const dist=portrait?9.4:7.6,ty=portrait?.8:2.75,cy=portrait?2.2:1.8,off=portrait?0:phoneL?2.1:1.0;
   const L=[];
   L.push([[0,1.75,11],[0,2.6,-30]]);
   L.push(portrait?[[1.3,2.2,.5],[0,2.9,SZ]]:[[2.3,2.05,-2.2],[-.6,3.3,SZ]]);
